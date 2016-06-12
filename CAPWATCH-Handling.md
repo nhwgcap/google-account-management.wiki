@@ -1,0 +1,3 @@
+Code to read the CAPWATCH files should be in a separate package from the main application, however only those aspects required for the application need be implemented initially. This may ultimately move to a separate library if it is desirable to share or reuse independently of the user management application.
+
+One option would be to use [`CsvJdbc`](http://csvjdbc.sourceforge.net/index.html). This may be sufficient for simple cases, but if not it may be desirable to create Java classes for each table referenced and/or use the streams API to filter rows.
