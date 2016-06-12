@@ -1,1 +1,1 @@
-This application will synchronize Google accounts from a CAPWATCH download.
+This application will synchronize Google accounts and manage group members based on data from a CAPWATCH download.
