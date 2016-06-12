@@ -1,1 +1,1 @@
-Welcome to the google-account-management wiki!
+This application will synchronize Google accounts from a CAPWATCH download.
