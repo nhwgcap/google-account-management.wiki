@@ -4,12 +4,12 @@ The following details should be mapped from CAPWATCH to the Google account.
 
 |CAPWATCH Table|CAPWATCH Field|Google User Field|
 |-----|-----|-----|
-|Member|NameFirst|name.givenName|
-|Member|NameLast|name.familyName|
-|Member|CAPID|externalIds[].value|
-||"organization"|externalIds[].type|
-|Member|Type|organizations[].description|
-||true"|organizations[].primary|
-|Member|Unit|orgUnitPath|
+|Member|NameFirst|`name.givenName`|
+|Member|NameLast|`name.familyName`|
+|Member|CAPID|`externalIds[].value` where `externalIds[].type == "organization"`|
+|Member|Type|`organizations[].description` where `organizations[].primary == true`|
+|Member|Unit|`orgUnitPath`|
+|MbrContact|Type="EMAIL" and Priority="PRIMARY"|`primaryEmail`|
 
-Update using [`directory.users.insert`](https://developers.google.com/admin-sdk/directory/v1/reference/users/insert).
+Get using [`directory.users.list`](https://developers.google.com/admin-sdk/directory/v1/reference/users/list)
+Update using [`directory.users.insert`](https://developers.google.com/admin-sdk/directory/v1/reference/users/insert)
